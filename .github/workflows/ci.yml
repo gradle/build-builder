@@ -30,7 +30,7 @@ jobs:
       - uses: android-actions/setup-android@v4
         with:
           packages: 'platforms;android-34 build-tools;34.0.0'
-      - uses: gradle/actions/setup-gradle@v6.4.1
+      - uses: gradle/actions/setup-gradle@v6.5.0
       - run: ./gradlew build -Porg.gradle.java.installations.fromEnv=JAVA_HOME_17_X64
       - name: Upload test reports on failure
         if: failure()
